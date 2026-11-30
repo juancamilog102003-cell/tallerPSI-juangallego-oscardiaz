@@ -1,25 +1,31 @@
 Ejercicios de Java – Taller PSI
 
-Repositorio académico que contiene una colección de 10 ejercicios desarrollados en Java como parte de las actividades de formación en Ingeniería de Sistemas.
+Repositorio académico que reúne ejercicios prácticos desarrollados en Java para fortalecer la lógica de programación y los fundamentos del lenguaje.
 
-El objetivo del taller es practicar los fundamentos de programación y fortalecer las habilidades de resolución de problemas mediante el lenguaje Java.
+📚 Ejercicios incluidos
 
-📚 Contenido
-
-El repositorio contiene 10 ejercicios implementados en archivos .java, cada uno correspondiente a una actividad del taller.
+1. Validación de contraseñas.
+2. Cálculo del promedio de cinco notas de un estudiante.
+3. Tabla de multiplicar.
+4. Identificación del número mayor y menor.
+5. Cálculo del factorial de un número.
+6. Clasificación de edades.
+7. Menú de operaciones matemáticas.
+8. Conteo de números positivos y negativos.
+9. Simulación de un cajero automático.
+10. Juego de adivinar un número.
 
 🛠️ Tecnologías utilizadas
 
 * Java
-* Programación orientada a objetos
-* Visual Studio Code
+* Programación estructurada
+* Estructuras condicionales.
+* Estructuras repetitivas.
+* Variables y operadores.
 
-🎯 Objetivos de aprendizaje
+🎯 Objetivo académico
 
-* Fortalecer los fundamentos de programación.
-* Practicar la sintaxis del lenguaje Java.
-* Desarrollar la lógica de programación.
-* Resolver problemas mediante código.
+Fortalecer la lógica de programación mediante ejercicios prácticos que permiten aplicar conceptos fundamentales de Java y desarrollar habilidades para la resolución de problemas.
 
 👨‍💻 Autores
 
